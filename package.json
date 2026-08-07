@@ -1,0 +1,61 @@
+{
+  "name": "@leonsilicon/fontpkg-irg-n2878",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Font package for CJKComp-Regular.ttf attached to IRG N2878, Updated proposal to encode CJK Unified Ideographs Components",
+  "keywords": [
+    "font",
+    "fonts",
+    "ttf",
+    "truetype",
+    "unicode",
+    "cjk",
+    "cjk-components",
+    "ideographic-components",
+    "IRG N2878"
+  ],
+  "license": "UNLICENSED",
+  "style": "index.css",
+  "scripts": {
+    "generate": "tsx _generate.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "bun run typecheck && bun run generate",
+    "prepublishOnly": "bun run check"
+  },
+  "files": [
+    "irg-n2878-cjkcomp-Regular.ttf",
+    "component.att",
+    "component.blk",
+    "gca.txt",
+    "gf0011.txt",
+    "gf0014.txt",
+    "gf3001.txt",
+    "hk.txt",
+    "ort.txt",
+    "srcref.txt",
+    "uk.txt",
+    "utc.txt",
+    "index.css",
+    "NOTICE.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leonsilicon/fontpkg-irg-n2878.git"
+  },
+  "bugs": {
+    "url": "https://github.com/leonsilicon/fontpkg-irg-n2878/issues"
+  },
+  "homepage": "https://github.com/leonsilicon/fontpkg-irg-n2878#readme",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "fonteditor-core": "^2.6.3",
+    "pdfjs-dist": "^6.1.200",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,8 @@
+GCP-[0-9]{5} | (GCP-ddddd)
+CJK components from China. The components from GCP-00001 to GCP-00219 derive from GF 3001-1997 (Chinese Character Component Standard of GB 13000.1 Character Set for Information Processing, 信息处理用 GB 13000.1 字符集汉字部件规范), GF 0014-2009 (Specification of Common Modern Chinese Character Components and Component Names, 现代常用字部件及部件名称规范), GF 0011-2022 (The Table of Indexing Chinese Character Component, 汉字部首表), and other components decomposed from characters in GB 18030 implementation level two.
+
+HCP-[0-9]{5} | (HCP-ddddd)
+CJK components from HKSAR. The components from HCP-00001 to HCP-00636 derive from the document “Table of Basic Components for Kai Style Chinese Font in Hong Kong” (香港電腦漢字楷體字形基礎部件表).
+
+TCP-[0-9]{5} | (TCP-ddddd)
+CJK components from TCA. The components from TCP-00001 to TCP-00517 derive from TCA-CNS 11643-2 (Basic components and component attributes for Chinese characters, 中文字基礎部件及部件屬性). The components from TCP-01000 to TCP-01140 derive from the CJK Components Review Tool (中日韓部件校閱工具), with the website <https://comp.cmex.org.tw/>.
